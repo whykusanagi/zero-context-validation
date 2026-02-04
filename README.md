@@ -42,6 +42,10 @@ ls ~/.claude/skills/zero-context-validation/SKILL.md
 
 ---
 
+> **Built by [whykusanagi](https://whykusanagi.xyz)** - VTuber, AI developer, and content creator exploring the intersection of AI agents, documentation quality, and developer experience. Watch AI coding sessions and skill development live on [Twitch](https://twitch.tv/whykusanagi).
+
+---
+
 ## The Problem
 
 **You write documentation that looks complete.** You review it and think "this is clear." But when a developer tries to use it, they get blocked:
@@ -267,6 +271,14 @@ It's like **TDD for documentation**: Test (blind sub-agent) fails → Fix docs �
 - Submit pull requests with improvements
 - Follow TDD methodology for skill changes (see [writing-skills](https://github.com/anthropics/skills))
 
+**Connect with whykusanagi:**
+- 🌐 [Website](https://whykusanagi.xyz)
+- 📺 [Twitch](https://twitch.tv/whykusanagi) - AI coding streams & skill development
+- 🎥 [YouTube](https://youtube.com/@whykusanagi)
+- 🐦 [Twitter/X](https://twitter.com/whykusanagi)
+- 💬 [Discord](https://discord.gg/uCG766xfnB)
+- 🎨 [TikTok](https://www.tiktok.com/@whykusanagi)
+
 **Related Resources:**
 - [Anthropic Skills Specification](https://github.com/anthropics/skills)
 - [Claude Code Documentation](https://code.claude.com/docs)
@@ -300,6 +312,10 @@ git clone https://github.com/whykusanagi/zero-context-validation.git ~/.claude/s
 
 ---
 
-*Built by [whykusanagi](https://github.com/whykusanagi) • Tested with TDD methodology • Ready for production*
+### Created by whykusanagi
+
+[🌐 Website](https://whykusanagi.xyz) • [📺 Twitch](https://twitch.tv/whykusanagi) • [🎥 YouTube](https://youtube.com/@whykusanagi) • [🐦 Twitter](https://twitter.com/whykusanagi) • [💬 Discord](https://discord.gg/uCG766xfnB)
+
+*Tested with TDD methodology • Validated under pressure • Ready for production*
 
 </div>
