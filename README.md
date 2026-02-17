@@ -6,12 +6,12 @@
 
 [![TDD Validated](https://img.shields.io/badge/TDD-Validated-brightgreen?style=flat-square)](https://github.com/whykusanagi/zero-context-validation)
 [![Compliance](https://img.shields.io/badge/Claude%20Skills-Compliant-blue?style=flat-square)](https://github.com/anthropics/skills)
-[![Token Efficient](https://img.shields.io/badge/Token%20Count-500%20words-orange?style=flat-square)](SKILL.md)
+[![Token Efficient](https://img.shields.io/badge/Token%20Count-500%20words-orange?style=flat-square)](skills/zero-context-validation/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 *Prevent documentation gaps from wasting developer time*
 
-[Get Started](#-get-started) • [How It Works](#how-it-works) • [Examples](examples.md) • [Workflow](workflow.md)
+[Get Started](#-get-started) • [How It Works](#how-it-works) • [Examples](skills/zero-context-validation/examples.md) • [Workflow](skills/zero-context-validation/workflow.md)
 
 </div>
 
@@ -26,19 +26,22 @@
 
 **Quick Install:**
 ```bash
-# Clone to your skills directory
-git clone https://github.com/whykusanagi/zero-context-validation.git \
-  ~/.claude/skills/zero-context-validation
+# Option 1: Install from official marketplace (recommended)
+/plugin install zero-context-validation@claude-plugins-official
 
-# Verify installation
-ls ~/.claude/skills/zero-context-validation/SKILL.md
+# Option 2: Install directly from GitHub
+/plugin install github:whykusanagi/zero-context-validation
+
+# Option 3: Manual installation
+git clone https://github.com/whykusanagi/zero-context-validation.git \
+  ~/.claude/plugins/whykusanagi/zero-context-validation
 ```
 
 **Bootstrap Checklist:**
-1. ✅ Install skill in your agent's skills directory
+1. ✅ Install plugin using one of the methods above
 2. ✅ Prepare documentation to test
 3. ✅ Define clear implementation task
-4. ✅ Invoke skill when testing documentation completeness
+4. ✅ Invoke `/zero-context-validation` skill when testing documentation completeness
 
 ---
 
@@ -113,20 +116,20 @@ graph TD
 
 ### Core Components
 
-**Main Skill ([SKILL.md](SKILL.md))**
+**Main Skill ([SKILL.md](skills/zero-context-validation/SKILL.md))**
 - 500-word reference guide (token efficient)
 - Quick Reference table for common situations
 - Iron Law enforcement (no assumptions allowed)
 - Rationalization table countering common excuses
 - Red flags detection for compromised validation
 
-**Detailed Examples ([examples.md](examples.md))**
+**Detailed Examples ([examples.md](skills/zero-context-validation/examples.md))**
 - Multi-iteration workflow (3 iterations typical)
 - Success vs. failure scenarios
 - Gap reporting format templates
 - Real development integration patterns
 
-**Visual Workflow ([workflow.md](workflow.md))**
+**Visual Workflow ([workflow.md](skills/zero-context-validation/workflow.md))**
 - ASCII diagram of main agent + blind sub-agent loop
 - Concrete 3-iteration example
 - Integration with development workflow
@@ -302,13 +305,13 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 **🚀 Ready to validate your documentation?**
 
-Install the skill and spawn your first blind sub-agent to find gaps before they waste developer time.
+Install the plugin and spawn your first blind sub-agent to find gaps before they waste developer time.
 
 ```bash
-git clone https://github.com/whykusanagi/zero-context-validation.git ~/.claude/skills/zero-context-validation
+/plugin install zero-context-validation@claude-plugins-official
 ```
 
-[Install Now](#-get-started) • [View Examples](examples.md) • [Read Full Spec](SKILL.md)
+[Install Now](#-get-started) • [View Examples](skills/zero-context-validation/examples.md) • [Read Full Spec](skills/zero-context-validation/SKILL.md)
 
 ---
 
