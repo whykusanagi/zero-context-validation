@@ -37,7 +37,7 @@ Test documentation completeness by spawning blind sub-agents to attempt implemen
 
 **1. Prepare:** Define implementation task for blind agent.
 
-**2. Spawn:** Use superpowers:dispatching-parallel-agents - ZERO context, ONLY docs, NO assumptions, REPORT gaps.
+**2. Spawn:** Launch blind sub-agent using Task tool - ZERO context, ONLY docs, NO assumptions, REPORT gaps.
 
 **3. Judge:** Succeeds clean → docs ready ✅ | Reports gaps → fix, re-test | Invents → strengthen rules, re-test
 
@@ -93,6 +93,9 @@ Typical workflow: 3 iterations to find and fix gaps. See `examples.md` for detai
 
 ## Related Skills
 
-- **superpowers:dispatching-parallel-agents** - REQUIRED for launching test agents
 - **superpowers:test-driven-development** - Same principles, applied to docs
 - **superpowers:writing-skills** - Testing skills uses same validation
+
+## Technical Implementation
+
+Uses the built-in Task tool to spawn blind sub-agents. No external dependencies required.

@@ -21,8 +21,9 @@
 
 **Prerequisites:**
 - [ ] Claude Code or compatible AI agent
-- [ ] `superpowers:dispatching-parallel-agents` skill installed
 - [ ] Documentation you want to validate
+
+No external dependencies required - uses built-in Task tool.
 
 **Quick Install:**
 ```bash
