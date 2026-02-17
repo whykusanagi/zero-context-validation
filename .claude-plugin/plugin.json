@@ -1,0 +1,22 @@
+{
+  "name": "zero-context-validation",
+  "version": "1.0.1",
+  "description": "Test documentation completeness using blind sub-agents - expose documentation gaps before they waste developer time",
+  "author": {
+    "name": "whykusanagi",
+    "url": "https://whykusanagi.xyz"
+  },
+  "homepage": "https://github.com/whykusanagi/zero-context-validation",
+  "repository": "https://github.com/whykusanagi/zero-context-validation",
+  "license": "MIT",
+  "keywords": [
+    "documentation",
+    "testing",
+    "validation",
+    "quality-assurance",
+    "blind-testing",
+    "tdd",
+    "developer-experience"
+  ],
+  "category": "development"
+}
